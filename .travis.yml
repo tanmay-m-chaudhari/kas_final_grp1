@@ -1,0 +1,7 @@
+language: generic
+os: linux
+
+jobs:
+  include:
+    - stage: lint
+      script: echo "no source to lint"
